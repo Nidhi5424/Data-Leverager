@@ -1,0 +1,9 @@
+EmployeeID,Name,Region,Department,JoiningDate,Birthdate
+E101,John Smith,North,Sales,01-06-2022,15-05-1990
+E102,Maria Garcia,South,Sales,15-07-2021,22-08-1988
+E103,James Johnson,East,Marketing,20-02-2023,10-11-1995
+E104,Patricia Brown,West,Sales,05-09-2020,30-01-1985
+E105,Michael Davis,North,Sales,12-11-2023,18-07-1998
+E106,Linda Rodriguez,South,Marketing,18-03-2022,25-09-1992
+E107,Robert Wilson,West,Sales,25-08-2021,05-03-1991
+E108,Jennifer Miller,East,Sales,01-02-2024,12-06-1999
